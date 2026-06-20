@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Daily Blog</title>
+<audio autoplay loop>
+
+<source src="audio/music.mp3"
+type="audio/mp3">
+
+</audio>
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+.dashboard{
+padding:120px 8% 80px;
+}
+
+.dashboard-grid{
+display:grid;
+grid-template-columns:280px 1fr;
+gap:30px;
+}
+
+.sidebar{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+border-radius:25px;
+padding:25px;
+}
+
+.sidebar a{
+display:block;
+padding:15px;
+margin:10px 0;
+text-decoration:none;
+color:white;
+border-radius:12px;
+transition:.3s;
+}
+
+.sidebar a:hover{
+background:#38bdf8;
+}
+
+.main-panel{
+display:flex;
+flex-direction:column;
+gap:25px;
+}
+
+.analytics{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.stat-card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(20px);
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.stat-card h2{
+font-size:35px;
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.table-box{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+overflow:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:15px;
+text-align:left;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.chart-box{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+}
+
+.bar{
+height:18px;
+background:#38bdf8;
+border-radius:20px;
+margin:10px 0;
+}
+
+.activity{
+background:rgba(255,255,255,.08);
+padding:25px;
+border-radius:20px;
+}
+
+.activity p{
+padding:12px 0;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+@media(max-width:900px){
+
+.dashboard-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Daily Blog</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="blog.html">Blogs</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="dashboard">
+
+<h1 class="title">Admin Dashboard</h1>
+
+<div class="dashboard-grid">
+
+<div class="sidebar">
+
+<h2 style="margin-bottom:20px;">
+Dashboard Menu
+</h2>
+
+<a href="#">📊 Analytics</a>
+<a href="#">📝 Manage Blogs</a>
+<a href="#">👥 Users</a>
+<a href="#">💬 Comments</a>
+<a href="#">📷 Gallery</a>
+<a href="#">📧 Messages</a>
+<a href="#">⚙ Settings</a>
+
+</div>
+
+<div class="main-panel">
+
+<div class="analytics">
+
+<div class="stat-card">
+<h2>12,500</h2>
+<p>Total Visitors</p>
+</div>
+
+<div class="stat-card">
+<h2>250</h2>
+<p>Total Blogs</p>
+</div>
+
+<div class="stat-card">
+<h2>3,500</h2>
+<p>Subscribers</p>
+</div>
+
+<div class="stat-card">
+<h2>850</h2>
+<p>Comments</p>
+</div>
+
+</div>
+
+<div class="chart-box">
+
+<h2 style="margin-bottom:20px;">
+Website Traffic
+</h2>
+
+<p>January</p>
+<div class="bar" style="width:70%;"></div>
+
+<p>February</p>
+<div class="bar" style="width:85%;"></div>
+
+<p>March</p>
+<div class="bar" style="width:60%;"></div>
+
+<p>April</p>
+<div class="bar" style="width:95%;"></div>
+
+<p>May</p>
+<div class="bar" style="width:80%;"></div>
+
+</div>
+
+<div class="table-box">
+
+<h2 style="margin-bottom:20px;">
+Recent Blog Posts
+</h2>
+
+<table>
+
+<tr>
+<th>Title</th>
+<th>Category</th>
+<th>Views</th>
+</tr>
+
+<tr>
+<td>Future of AI</td>
+<td>Technology</td>
+<td>2,100</td>
+</tr>
+
+<tr>
+<td>Study Tips</td>
+<td>Education</td>
+<td>1,850</td>
+</tr>
+
+<tr>
+<td>Motivation</td>
+<td>Self Growth</td>
+<td>1,200</td>
+</tr>
+
+<tr>
+<td>Science Facts</td>
+<td>Science</td>
+<td>980</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="activity">
+
+<h2 style="margin-bottom:20px;">
+Recent Activity
+</h2>
+
+<p>✅ New subscriber joined.</p>
+<p>✅ New comment posted.</p>
+<p>✅ Blog article published.</p>
+<p>✅ Gallery updated.</p>
+<p>✅ Contact message received.</p>
+
+</div>
+
+<div class="table-box">
+
+<h2 style="margin-bottom:20px;">
+Notifications
+</h2>
+
+<p>🔔 25 new visitors today.</p>
+<p>🔔 5 new comments awaiting review.</p>
+<p>🔔 Newsletter campaign completed.</p>
+<p>🔔 Website backup successful.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Chandan Kumar Behera</h2>
+
+<p>B.Sc Student | Remuna Degree College</p>
+
+<p>
+© <span id="year"></span>
+Daily Blog Website
+</p>
+
+</footer>
+
+<script>
+document.getElementById("year").innerHTML =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>

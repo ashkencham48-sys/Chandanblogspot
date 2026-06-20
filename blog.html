@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogs | Chandan Kumar Behera</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="loader"></div>
+
+<div id="progressBar"
+style="
+position:fixed;
+top:0;
+left:0;
+height:5px;
+width:0%;
+background:#38bdf8;
+z-index:9999;
+"></div>
+
+<header>
+
+<div class="logo">Daily Blog</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blogs</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<button id="darkModeBtn" class="btn">
+🌙 Mode
+</button>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Daily Blog Articles</h1>
+
+<p>
+Explore educational content, technology,
+science, motivation and student life articles.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Search Blogs</h2>
+
+<div style="max-width:600px;margin:auto;">
+
+<input
+type="text"
+id="searchBlog"
+placeholder="Search blogs..."
+style="
+width:100%;
+padding:18px;
+border:none;
+border-radius:15px;
+font-size:16px;
+">
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Featured Blogs</h2>
+
+<div class="blogs">
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000">
+
+<div class="blog-content">
+
+<h3>Future of Artificial Intelligence</h3>
+
+<p>
+Learn how AI is transforming education,
+healthcare and modern technology.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+<button class="like-btn btn"
+style="margin-top:15px;">
+❤️ 0
+</button>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1000">
+
+<div class="blog-content">
+
+<h3>Study Tips for College Students</h3>
+
+<p>
+Effective methods to improve concentration,
+memory and examination performance.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+<button class="like-btn btn"
+style="margin-top:15px;">
+❤️ 0
+</button>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1000">
+
+<div class="blog-content">
+
+<h3>Motivation for Success</h3>
+
+<p>
+Build discipline, confidence and consistency
+to achieve your goals.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+<button class="like-btn btn"
+style="margin-top:15px;">
+❤️ 0
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Technology Blogs</h2>
+
+<div class="blogs">
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000">
+
+<div class="blog-content">
+
+<h3>Latest Technology Trends</h3>
+
+<p>
+Discover emerging innovations and digital
+transformation technologies.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000">
+
+<div class="blog-content">
+
+<h3>Web Development Guide</h3>
+
+<p>
+Learn HTML, CSS and JavaScript fundamentals
+for modern websites.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1000">
+
+<div class="blog-content">
+
+<h3>Robotics and Automation</h3>
+
+<p>
+Understand the future impact of robots
+and intelligent systems.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Science Blogs</h2>
+
+<div class="blogs">
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1000">
+
+<div class="blog-content">
+
+<h3>Interesting Physics Concepts</h3>
+
+<p>
+Explore motion, energy, gravity and
+real-world applications.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1532187643603-ba119ca4109e?w=1000">
+
+<div class="blog-content">
+
+<h3>Modern Biology</h3>
+
+<p>
+Learn about genetics, biotechnology and
+living organisms.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1532634993-15f421e42ec0?w=1000">
+
+<div class="blog-content">
+
+<h3>Scientific Discoveries</h3>
+
+<p>
+Important discoveries that changed
+human civilization.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Newsletter</h2>
+
+<div class="audio-box">
+
+<p style="margin-bottom:20px;">
+Subscribe for daily educational articles.
+</p>
+
+<input
+type="email"
+id="newsletterEmail"
+placeholder="Enter your email"
+style="
+padding:15px;
+width:300px;
+max-width:90%;
+border:none;
+border-radius:10px;
+margin-bottom:20px;
+">
+
+<br>
+
+<button onclick="subscribeNewsletter()">
+Subscribe Now
+</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Follow Me</h2>
+
+<div class="social">
+
+<button
+class="youtube"
+onclick="window.open('https://youtube.com','_blank')">
+YouTube
+</button>
+
+<button
+class="instagram"
+onclick="window.open('https://instagram.com','_blank')">
+Instagram
+</button>
+
+</div>
+
+</section>
+
+<div class="top-btn">
+↑
+</div>
+
+<footer>
+
+<h2>Chandan Kumar Behera</h2>
+
+<p>
+B.Sc Student | Remuna Degree College
+</p>
+
+<p>
+© <span id="year"></span>
+Daily Blog Website
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

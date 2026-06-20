@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Chandan Kumar Behera</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="loader"></div>
+
+<div id="progressBar"
+style="
+position:fixed;
+top:0;
+left:0;
+height:5px;
+width:0%;
+background:#38bdf8;
+z-index:9999;
+"></div>
+
+<header>
+
+<div class="logo">Daily Blog</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blogs</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<button id="darkModeBtn" class="btn">
+🌙 Mode
+</button>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Contact Me</h1>
+
+<p>
+Get in touch for collaboration, education,
+technology discussions and feedback.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Send Message</h2>
+
+<form id="contactForm"
+style="
+max-width:800px;
+margin:auto;
+">
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<input
+type="text"
+placeholder="Subject"
+required>
+
+<textarea
+rows="7"
+placeholder="Write Your Message"
+required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2 class="title">Contact Information</h2>
+
+<div class="stats">
+
+<div class="card">
+<h3>📧</h3>
+<p>Email Support</p>
+<p>yourmail@example.com</p>
+</div>
+
+<div class="card">
+<h3>📱</h3>
+<p>WhatsApp</p>
+<p>+91 XXXXX XXXXX</p>
+</div>
+
+<div class="card">
+<h3>📍</h3>
+<p>Location</p>
+<p>Remuna, Odisha, India</p>
+</div>
+
+<div class="card">
+<h3>🎓</h3>
+<p>College</p>
+<p>Remuna Degree College</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Quick Contact</h2>
+
+<div class="social">
+
+<button
+class="youtube"
+onclick="window.open('https://youtube.com','_blank')">
+YouTube
+</button>
+
+<button
+class="instagram"
+onclick="window.open('https://instagram.com','_blank')">
+Instagram
+</button>
+
+<button
+style="
+background:#25D366;
+color:white;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-weight:600;
+"
+onclick="window.open('https://wa.me/911234567890','_blank')">
+WhatsApp
+</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Google Map</h2>
+
+<div class="audio-box">
+
+<iframe
+src="https://maps.google.com/maps?q=remuna%20odisha&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="450"
+style="border:0;border-radius:20px;"
+loading="lazy">
+</iframe>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Frequently Asked Questions</h2>
+
+<div class="blogs">
+
+<div class="blog-card">
+
+<div class="blog-content">
+
+<h3>Who is Chandan Kumar Behera?</h3>
+
+<p>
+A B.Sc student and educational blogger from
+Remuna Degree College.
+</p>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<div class="blog-content">
+
+<h3>What content is published?</h3>
+
+<p>
+Educational articles, technology updates,
+science topics and motivation.
+</p>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<div class="blog-content">
+
+<h3>How can I contact you?</h3>
+
+<p>
+You can use the contact form, email,
+WhatsApp or social media links.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Newsletter Subscription</h2>
+
+<div class="audio-box">
+
+<p style="margin-bottom:20px;">
+Subscribe to receive new blog updates.
+</p>
+
+<input
+type="email"
+id="newsletterEmail"
+placeholder="Enter Email"
+style="
+width:320px;
+max-width:95%;
+padding:15px;
+border:none;
+border-radius:10px;
+margin-bottom:20px;
+">
+
+<br>
+
+<button onclick="subscribeNewsletter()">
+Subscribe
+</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Follow Me</h2>
+
+<div class="social">
+
+<button
+class="youtube"
+onclick="window.open('https://youtube.com','_blank')">
+YouTube
+</button>
+
+<button
+class="instagram"
+onclick="window.open('https://instagram.com','_blank')">
+Instagram
+</button>
+
+</div>
+
+</section>
+
+<div class="top-btn">
+↑
+</div>
+
+<footer>
+
+<h2>Chandan Kumar Behera</h2>
+
+<p>
+B.Sc Student | Remuna Degree College
+</p>
+
+<p>
+© <span id="year"></span>
+Daily Blog Website
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

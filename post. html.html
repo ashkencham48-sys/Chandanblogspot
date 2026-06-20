@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Post | Daily Blog</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="loader"></div>
+
+<div id="progressBar"
+style="
+position:fixed;
+top:0;
+left:0;
+height:5px;
+width:0%;
+background:#38bdf8;
+z-index:9999;
+"></div>
+
+<header>
+
+<div class="logo">Daily Blog</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="blog.html">Blogs</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<button id="darkModeBtn" class="btn">
+🌙 Mode
+</button>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>The Future of Artificial Intelligence</h1>
+
+<p>
+Published by Chandan Kumar Behera
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="blog-card">
+
+<img
+src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200"
+style="height:500px;object-fit:cover;">
+
+<div class="blog-content">
+
+<h2>Introduction</h2>
+
+<p>
+Artificial Intelligence (AI) is one of the
+most important technologies of the modern era.
+It enables machines to learn, analyze data,
+and make intelligent decisions.
+</p>
+
+<br>
+
+<h2>How AI is Changing Education</h2>
+
+<p>
+AI-powered learning platforms help students
+understand difficult topics through
+personalized learning experiences.
+Educational tools can identify weaknesses
+and suggest improvements.
+</p>
+
+<br>
+
+<h2>AI in Healthcare</h2>
+
+<p>
+Doctors and hospitals use AI systems for
+diagnosis, medical imaging, disease prediction,
+and patient monitoring.
+AI improves efficiency and accuracy.
+</p>
+
+<br>
+
+<h2>AI in Daily Life</h2>
+
+<p>
+From smartphones and voice assistants to
+recommendation systems and navigation apps,
+AI has become a part of everyday life.
+</p>
+
+<br>
+
+<h2>Future Opportunities</h2>
+
+<p>
+The future of AI includes robotics,
+self-driving vehicles, smart cities,
+advanced healthcare systems, and scientific
+discoveries that can improve human life.
+</p>
+
+<br>
+
+<h2>Conclusion</h2>
+
+<p>
+AI will continue to transform industries
+and create new opportunities.
+Learning technology and digital skills
+will become increasingly important.
+</p>
+
+<br>
+
+<button class="like-btn btn">
+❤️ Like Article
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Listen to Article</h2>
+
+<div class="audio-box">
+
+<p style="margin-bottom:20px;">
+Play the audio version of this article.
+</p>
+
+<button onclick="playAudio()">
+▶ Play Audio
+</button>
+
+<audio id="audio">
+<source src="audio/article.mp3" type="audio/mp3">
+</audio>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Leave a Comment</h2>
+
+<form id="contactForm"
+style="
+max-width:700px;
+margin:auto;
+">
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Your Email"
+required>
+
+<textarea
+rows="6"
+placeholder="Write Your Comment"
+required></textarea>
+
+<button type="submit">
+Post Comment
+</button>
+
+</form>
+
+</section>
+
+<section>
+
+<h2 class="title">Related Articles</h2>
+
+<div class="blogs">
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000">
+
+<div class="blog-content">
+
+<h3>Web Development Guide</h3>
+
+<p>
+Learn modern web development techniques.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1000">
+
+<div class="blog-content">
+
+<h3>Technology Trends</h3>
+
+<p>
+Latest innovations shaping the future.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=1000">
+
+<div class="blog-content">
+
+<h3>Student Success Tips</h3>
+
+<p>
+Boost productivity and learning skills.
+</p>
+
+<a href="post.html" class="btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Follow Me</h2>
+
+<div class="social">
+
+<button
+class="youtube"
+onclick="window.open('https://youtube.com','_blank')">
+YouTube
+</button>
+
+<button
+class="instagram"
+onclick="window.open('https://instagram.com','_blank')">
+Instagram
+</button>
+
+</div>
+
+</section>
+
+<div class="top-btn">
+↑
+</div>
+
+<footer>
+
+<h2>Chandan Kumar Behera</h2>
+
+<p>B.Sc Student | Remuna Degree College</p>
+
+<p>
+© <span id="year"></span>
+Daily Blog Website
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
